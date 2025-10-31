@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jogo de Conhecimento de TI - Drag & Drop</title>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <script defer src="script.js"></script>
+</head>
+<body>
+    <div class="container">
+       
+        <div class="card" id="level-selection">
+            <h1>Jogo de Conhecimento de Tecnologias da Informação</h1>
+            <div id="level-selector">
+                <button onclick="startGame('easy')">
+                    <i class="fas fa-star"></i>
+                    Fácil
+                </button>
+                <button onclick="startGame('medium')">
+                    <i class="fas fa-star-half-alt"></i>
+                    Médio
+                </button>
+                <button onclick="startGame('hard')">
+                    <i class="fas fa-star-and-crescent"></i>
+                    Difícil
+                </button>
+            </div>
+        </div>
+        
+  
+        <div id="game-area">
+            <button id="back-button" onclick="goBackToLevelSelection()">
+                <i class="fas fa-arrow-left"></i>
+                Voltar
+            </button>
+            <div id="score">Pontuação: 100</div>
+            <div id="items-container"></div>
+            <div id="drop-zones">
+                <div class="drop-zone" data-category="Linguagens de Programação">
+                    <h3>Linguagens de Programação</h3>
+                    <div class="dropped-items" id="dropped-languages"></div>
+                </div>
+                <div class="drop-zone" data-category="Frameworks / Bibliotecas">
+                    <h3>Frameworks / Bibliotecas</h3>
+                    <div class="dropped-items" id="dropped-frameworks"></div>
+                </div>
+                <div class="drop-zone" data-category="Banco de Dados Relacional">
+                    <h3>Banco de Dados Relacional</h3>
+                    <div class="dropped-items" id="dropped-relational"></div>
+                </div>
+                <div class="drop-zone" data-category="Banco de Dados Não Relacional">
+                    <h3>Banco de Dados Não Relacional</h3>
+                    <div class="dropped-items" id="dropped-nonrelational"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
